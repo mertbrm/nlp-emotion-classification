@@ -8,6 +8,7 @@ The goal of this project is to build a machine learning model that can identify 
 
 The model uses a dataset containing 79,595 sentences across 20 emotion categories.
 
+
 ## Technologies Used
 
 - Python
@@ -40,6 +41,17 @@ The model uses a dataset containing 79,595 sentences across 20 emotion categorie
 ## Emotion Categories
 
 The model classifies text into 20 categories, including happiness, sadness, anger, anxiety, gratitude, fear, love, and surprise.
+
+## Visualizations
+
+### 1. Emotion Distribution
+![Emotion Distribution](images/emotion_distribution.png)
+
+### 2. Text Length Distribution
+![Text Length Distribution](images/text_length_distribution.png)
+
+### 3. Confusion Matrix
+![Confusion Matrix](images/confusion_matrix.png)
 
 ## Limitations
 
